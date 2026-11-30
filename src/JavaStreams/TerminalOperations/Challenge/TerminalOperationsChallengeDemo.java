@@ -26,5 +26,7 @@ public class TerminalOperationsChallengeDemo {
         );
 
         // Total cost of all books in the bookstore
+        // Collecting books into a list of titles
+        // Grouping books by category
     }
 }
