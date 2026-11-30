@@ -43,7 +43,8 @@ public class TerminalOperationsChallengeDemo {
 
         // Grouping books by category
         Map<String, List<Book>> byCategory = books.stream()
-                .collect(Collectors.groupingBy(bookStringFunction));
+//                .collect(Collectors.groupingBy(bookStringFunction));      //OR
+                .collect(Collectors.groupingBy(Book::getCategory));         // This
         byCategory.forEach((category, bookList) -> {
             bookList.forEach(System.out::println);
         });
