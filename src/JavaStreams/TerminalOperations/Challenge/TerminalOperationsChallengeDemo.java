@@ -24,5 +24,7 @@ public class TerminalOperationsChallengeDemo {
                 new Books("Journey Through Space", 19.99, 2022, "Science"),
                 new Books("Forever Yours", 11.50, 2018, "Romance")
         );
+
+        // Total cost of all books in the bookstore
     }
 }
