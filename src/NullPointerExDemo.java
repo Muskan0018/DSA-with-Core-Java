@@ -1,0 +1,31 @@
+// Null Pointer Exception
+
+import java.util.Optional;
+
+public class NullPointerExDemo {
+    public static void main(String[] args) {
+
+        String name = "Virat";
+
+     // method for handle the Null Pointer Exception (it is verbose method)
+        if(name != null)
+            System.out.println(name.length());
+        else
+            System.out.println("no name value");
+
+//Concept-  Optionals (introduced in Java 8)
+/*
+        >  Optionals is a container object (Box).
+        > in this box, it may contain a value or it may not even happen.
+        > the actual value you need may be or it cannot happen again., that means there is NULL
+
+        * If you use an object & if that object is Null, then you can declare it as Optionals.,
+                 wrap it and send it.
+        * If you are sending it wrapped in Optionals, then it means that whoever that value is
+                going to the caller..,, he has to open this Box carefully as it may contain Null value.
+ */
+
+        Optional<String> optionalString = Optional.of("Java");
+        System.out.println(optionalString);
+    }
+}
