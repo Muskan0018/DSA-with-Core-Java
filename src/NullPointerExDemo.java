@@ -34,7 +34,20 @@ public class NullPointerExDemo {
         System.out.println(empty);
 
     // / Creating Null Optional: by using Optional.ofNullable
-        Optional<String> maybe = Optional.of(null);    // if you use Optional.of() instead of Optional.ofNullable()., the program will crash
+        Optional<String> maybe = Optional.ofNullable(null);    // if you use Optional.of() instead of Optional.ofNullable()., the program will crash
         System.out.println(maybe);
+
+// Checking Values
+        System.out.println(optionalString.isPresent());
+        System.out.println(maybe.isPresent());
+
+
+        System.out.println(optionalString.isEmpty());
+        System.out.println(maybe.isEmpty());
+
+// Retrieve the Value
+        // get() is used to retrieve the value (commonly not used)
+        System.out.println(optionalString.get());
+        System.out.println(maybe.get());
     }
 }
