@@ -25,7 +25,16 @@ public class NullPointerExDemo {
                 going to the caller..,, he has to open this Box carefully as it may contain Null value.
  */
 
+    // Creating Optional: by using Optional.of()
         Optional<String> optionalString = Optional.of("Java");
         System.out.println(optionalString);
+
+    // Creating Optional: by using Optional.empty()
+        Optional<String> empty = Optional.empty();
+        System.out.println(empty);
+
+    // / Creating Null Optional: by using Optional.ofNullable
+        Optional<String> maybe = Optional.of(null);    // if you use Optional.of() instead of Optional.ofNullable()., the program will crash
+        System.out.println(maybe);
     }
 }
