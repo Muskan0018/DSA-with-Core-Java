@@ -58,7 +58,15 @@ public class FunctionalOperatios {
         name.filter(n -> n.startsWith("V"))
                 .ifPresent(System.out::println);
                // or
-        name.filter(n -> true)     // simplify version 
+        name.filter(n -> true)     // simplify version
+                .ifPresent(System.out::println);
+
+// Combine all Operations ( ifPresent(), map() & filter())
+        System.out.println();
+        System.out.println("------ Combine All Operations ------");
+
+        name.filter(n -> n.startsWith("V"))
+                .map(String::toUpperCase)
                 .ifPresent(System.out::println);
     }
 }
