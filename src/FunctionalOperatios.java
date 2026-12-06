@@ -1,0 +1,41 @@
+import java.util.Optional;
+
+public class FunctionalOperatios {
+    public static void main(String[] args) {
+
+        Optional<String> name = Optional.of("Virat Kohli");
+        Optional<String> nullOptional = Optional.ofNullable(null);
+
+ /*
+         ifPresent(consumer) is a method of the Optional class that
+           executes an action only when a value is present.
+
+         In simple words:
+         - If a value exists → execute the code.
+         - If the value is empty → do nothing.
+
+        Basic syntax:
+           optional.ifPresent(value -> {
+                // Execute code if value is present
+           });
+ */
+        System.out.println("------ ifPresent() ------");
+
+        name.ifPresent(value -> {
+            System.out.println(value);
+            System.out.println("Hey King");
+        });
+           // or
+        name.ifPresent(val -> {     // both line 30 & 31 should not print b/c of empty optional
+            System.out.println(val);
+            System.out.println("null");
+        });
+
+        nullOptional.ifPresent(System.out::println);
+
+        System.out.println();
+        System.out.println("----- map() -----");
+        // map()
+        // filter()
+    }
+}
