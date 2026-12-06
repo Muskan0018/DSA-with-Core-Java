@@ -51,5 +51,14 @@ public class FunctionalOperatios {
          filter() -> Used to check a condition and keep the value only
                       if the condition is true.
          */
+
+        Optional<String> filteredName = name.filter(n -> n.startsWith("V"));
+        filteredName.ifPresent(System.out::println);
+               // or
+        name.filter(n -> n.startsWith("V"))
+                .ifPresent(System.out::println);
+               // or
+        name.filter(n -> true)     // simplify version 
+                .ifPresent(System.out::println);
     }
 }
