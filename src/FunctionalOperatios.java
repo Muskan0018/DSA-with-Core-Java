@@ -25,13 +25,13 @@ public class FunctionalOperatios {
             System.out.println(value);
             System.out.println("Hey King");
         });
-           // or
-        name.ifPresent(val -> {     // both line 30 & 31 should not print b/c of empty optional
+             // or
+        name.ifPresent(System.out::println);
+
+        nullOptional.ifPresent(val -> {     // both line 30 & 31 should not print b/c of empty optional
             System.out.println(val);
             System.out.println("null");
         });
-
-        nullOptional.ifPresent(System.out::println);
 
         System.out.println();
         System.out.println("----- map() -----");
