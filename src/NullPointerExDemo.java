@@ -62,7 +62,7 @@ public class NullPointerExDemo {
 
   // Safe Value Retrieval
 
-        /*
+        /*  orElse() evaluates its default argument even when a value is present.
          orElse("default-value") -> If a value is present, returns the value, otherwise returns other.
             Params: other – the value to be returned, if no value is present.
                  May be null.
@@ -73,8 +73,18 @@ public class NullPointerExDemo {
         System.out.println(maybe.orElse(null));
         String temp = maybe.orElse("default");  // we can also this to variable & then use it easily
 
-        // orElseGet() ->
-//        System.out.println(optionalString.orElseGet());
+        /*
+           agar aapko DEFAULT_VALUE return krni h toh - orElse() use kro
+           agar aakpo function execute krna h jo default value return kre toh - orElseGet() use kro
+         */
+
+
+        /* orElseGet() evaluates the Supplier only when the Optional is empty.
+             Returns the actual value if present; otherwise, calls a Supplier to generate a default value.
+         orElseGet(<supplier>) -> If a value is present, returns the value, otherwise returns the result produced by the supplying function.
+
+         */
+        System.out.println(optionalString.orElseGet());
         // orElseThrow()
     }
 }
