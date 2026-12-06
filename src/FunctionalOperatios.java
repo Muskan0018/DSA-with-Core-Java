@@ -35,7 +35,21 @@ public class FunctionalOperatios {
 
         System.out.println();
         System.out.println("----- map() -----");
-        // map()
-        // filter()
+
+        // map() -> Used to transform the value inside Optional.
+
+        Optional<String> result = name.map(String::toUpperCase);
+        System.out.println(result);
+                             // or
+        String upperCase = String.valueOf(nullOptional.map(val1 -> val1.toUpperCase()));   // this give default as output
+        System.out.println(upperCase);
+
+        System.out.println();
+        System.out.println("----- filter() -----");
+
+        /*
+         filter() -> Used to check a condition and keep the value only
+                      if the condition is true.
+         */
     }
 }
