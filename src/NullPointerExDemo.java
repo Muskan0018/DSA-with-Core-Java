@@ -1,4 +1,12 @@
-// Null Pointer Exception
+/*
+    Optional is a container object that may or may not contain a non-null value.
+    It was introduced in Java 8 to help avoid NullPointerException and make null handling easier.
+
+In simple words, Optional tells us:
+- A value is present.
+- A value is not present (empty).
+
+ */
 
 import java.util.Optional;
 
