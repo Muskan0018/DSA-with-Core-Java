@@ -60,6 +60,8 @@ public class NullPointerExDemo {
 
         System.out.println("---------------- Safe Value Retrieval -------------");
 
+        System.out.println("---- orElse() -----");
+
   // Safe Value Retrieval
 
         /*  orElse() evaluates its default argument even when a value is present.
@@ -84,7 +86,25 @@ public class NullPointerExDemo {
          orElseGet(<supplier>) -> If a value is present, returns the value, otherwise returns the result produced by the supplying function.
 
          */
-        System.out.println(optionalString.orElseGet());
-        // orElseThrow()
+
+        System.out.println("---- orElseGet() -----");
+
+        String result = maybe.orElseGet(() -> {
+            System.out.println("Generating Deault Value");
+            return "default";
+        });
+        System.out.println(result);
+
+        System.out.println("----- orElseThrow() -----");
+
+        /*
+          orElseThrow() -> Throws an exception if the Optional is empty.
+          If a value is present, returns the value, otherwise throws an exception produced by the exception supplying function.
+        */
+
+        String newResult = maybe.orElseThrow(
+                () -> new RuntimeException("Not Found")
+        );
+        System.out.println(newResult);
     }
 }
