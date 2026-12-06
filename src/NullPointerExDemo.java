@@ -48,6 +48,25 @@ public class NullPointerExDemo {
 // Retrieve the Value
         // get() is used to retrieve the value (commonly not used)
         System.out.println(optionalString.get());
-        System.out.println(maybe.get());
+//        System.out.println(maybe.get());
+
+        System.out.println("---------------- Safe Value Retrieval -------------");
+
+  // Safe Value Retrieval
+
+        /*
+         orElse("default-value") -> If a value is present, returns the value, otherwise returns other.
+            Params: other – the value to be returned, if no value is present.
+                 May be null.
+            Returns:  the value, if present, otherwise other
+         */
+        System.out.println(optionalString.orElse("default"));
+        System.out.println(maybe.orElse("default"));
+        System.out.println(maybe.orElse(null));
+        String temp = maybe.orElse("default");  // we can also this to variable & then use it easily
+
+        // orElseGet() ->
+//        System.out.println(optionalString.orElseGet());
+        // orElseThrow()
     }
 }
